@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/rempler.com.ico",
     "slug": "homepage",
     "status": "down",
-    "uptime": "99.83%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.83%",
+    "uptime": "99.80%",
+    "uptimeDay": "93.09%",
+    "uptimeWeek": "99.01%",
+    "uptimeMonth": "99.77%",
+    "uptimeYear": "99.80%",
     "time": 400,
     "timeDay": 381,
     "timeWeek": 538,
@@ -31,7 +31,8 @@
       "2026-05-01": 33,
       "2026-05-03": 47,
       "2026-05-10": 108,
-      "2026-05-16": 25
+      "2026-05-16": 25,
+      "2026-12-22": 100
     }
   },
   {
